@@ -15,6 +15,16 @@
 > 两门公共课、1301 道题，一个纯静态网页全搞定：**顺序刷题、全真模考、错题本、考前速览、资料下载**。
 > 不需要注册登录，打开就能用，做题进度自动存在浏览器本地。
 
+<p align="center">
+  <img src="promo/banner-1280x640.png" alt="知行 · 期末刷题，就上知行" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://windy193.github.io/zhixing/"><b>🌐 在线体验：windy193.github.io/zhixing</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/windy193/zhixing/stargazers"><b>⭐ 觉得有用就点个 Star 吧</b></a>
+</p>
+
 ---
 
 ## ✨ 功能一览

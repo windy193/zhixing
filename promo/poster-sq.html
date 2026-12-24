@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+    color: #0f172a; position: relative;
+    background:
+      radial-gradient(700px 700px at 96% 0%, rgba(59,91,253,.22), transparent 60%),
+      radial-gradient(620px 620px at -5% 100%, rgba(224,97,47,.16), transparent 62%),
+      linear-gradient(150deg, #f3f6ff 0%, #eef2ff 100%);
+    padding: 48px 56px 38px;
+    display: flex; flex-direction: column;
+  }
+  .grid-bg {
+    position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(59,91,253,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(59,91,253,.055) 1px, transparent 1px);
+    background-size: 48px 48px;
+    -webkit-mask-image: linear-gradient(140deg, rgba(0,0,0,.9), transparent 70%);
+            mask-image: linear-gradient(140deg, rgba(0,0,0,.9), transparent 70%);
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 2; }
+  .brand { display: flex; align-items: center; gap: 18px; }
+  .brand img { width: 76px; height: 76px; border-radius: 21px; box-shadow: 0 10px 24px rgba(59,91,253,.28); }
+  .brand b { font-size: 44px; font-weight: 900; letter-spacing: 3px; display: block; line-height: 1; }
+  .brand span { font-size: 21px; color: #64748b; letter-spacing: 2px; display: block; margin-top: 7px; }
+  .free { background: #0f172a; color: #fff; font-size: 23px; font-weight: 700; padding: 13px 24px; border-radius: 999px; }
+
+  .mid { display: flex; gap: 16px; flex: 1; margin-top: 28px; position: relative; z-index: 2; min-height: 0; }
+  .left { flex: 1.06; display: flex; flex-direction: column; }
+  .tagline { font-size: 25px; font-weight: 700; color: #3b5bfd; background: rgba(59,91,253,.10); display: inline-block; padding: 10px 20px; border-radius: 999px; align-self: flex-start; }
+  h1 { font-size: 82px; line-height: 1.1; font-weight: 900; letter-spacing: -1px; margin-top: 18px; white-space: nowrap; }
+  h1 .hl { background: linear-gradient(100deg, #3b5bfd 10%, #7c3aed 90%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .desc { font-size: 26px; color: #475569; line-height: 1.55; margin-top: 16px; font-weight: 600; }
+  .desc b { color: #0f172a; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .chip { font-size: 21px; font-weight: 800; padding: 9px 17px; border-radius: 999px; background: #fff; border: 2px solid rgba(15,23,42,.08); }
+  .chip.b { background: #eef1ff; border-color: rgba(59,91,253,.25); color: #2f46d8; }
+  .chip.o { background: #fff1e8; border-color: rgba(224,97,47,.25); color: #c1501f; }
+
+  .right { flex: .94; position: relative; }
+  .phone { position: absolute; width: 280px; border-radius: 38px; background: #0f172a; padding: 8px; box-shadow: 0 34px 70px rgba(15,23,42,.30); }
+  .phone .screen { border-radius: 31px; overflow: hidden; background: #f4f6fb; height: 566px; }
+  .phone img { width: 100%; display: block; }
+  .pa { left: 4px; top: 26px; transform: rotate(-5deg); }
+  .pb { right: 4px; top: 62px; transform: rotate(4.5deg); }
+
+  .cta { position: relative; z-index: 2; margin-top: 22px; background: linear-gradient(120deg, #101828 0%, #1c2652 100%); border-radius: 30px; padding: 20px 26px; display: flex; align-items: center; gap: 26px; color: #fff; box-shadow: 0 22px 50px rgba(16,24,40,.32); }
+  .qr { width: 146px; height: 146px; border-radius: 20px; background: #fff; padding: 10px; flex: none; }
+  .qr img { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+  .ct { flex: 1; }
+  .ct .s1 { font-size: 22px; color: #a5b4fc; font-weight: 700; letter-spacing: 3px; }
+  .ct .url { font-size: 35px; font-weight: 900; margin-top: 6px; letter-spacing: .3px; }
+  .ct .star { display: inline-flex; align-items: center; gap: 9px; margin-top: 10px; font-size: 21px; font-weight: 700; color: #fde68a; background: rgba(253,230,138,.12); border: 1.5px solid rgba(253,230,138,.35); padding: 8px 16px; border-radius: 999px; }
+  .ct .star b { color: #fff; }
+  .foot { position: relative; z-index: 2; display: flex; justify-content: space-between; font-size: 20px; color: #64748b; margin-top: 16px; }
+  .foot b { color: #334155; }
+</style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="top">
+    <div class="brand"><img src="../public/logo.svg" alt="" /><div><b>知行</b><span>期末刷题 · 考前速览</span></div></div>
+    <div class="free">免费 · 免登录 · 手机电脑都能刷</div>
+  </div>
+
+  <div class="mid">
+    <div class="left">
+      <div class="tagline">大学生期末复习 · 打开就能刷</div>
+      <h1>期末刷题，<br><span class="hl">就上知行。</span></h1>
+      <div class="desc"><b>人工智能通识</b> + <b>思想道德与法治</b><br>三套题库 <b>1301 道</b>，零基础也能考前速览。</div>
+      <div class="chips">
+        <div class="chip b">答错即解析</div>
+        <div class="chip">答对自动下一题</div>
+        <div class="chip b">全真模考 100 题</div>
+        <div class="chip o">错题本</div>
+        <div class="chip">考前速览卡片</div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="phone pa"><div class="screen"><img src="../shots/gh-home.png" alt="" /></div></div>
+      <div class="phone pb"><div class="screen"><img src="../shots/gh-study-feedback.png" alt="" /></div></div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div class="qr"><img src="qr.png" alt="" /></div>
+    <div class="ct">
+      <div class="s1">扫码 / 浏览器打开</div>
+      <div class="url">windy193.github.io/zhixing</div>
+      <div class="star">★ <b>GitHub 搜 windy193/zhixing 点个 Star 支持一下</b></div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>© 2026 <b>知行</b> · 保留所有权利</span>
+    <span>问题反馈 / 建议：<b>2772510971@qq.com</b></span>
+  </div>
+</body>
+</html>
