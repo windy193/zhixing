@@ -8,6 +8,7 @@ const shots = [
   ['poster-v.html', 'poster-vertical.png', 1080, 1920],
   ['poster-sq.html', 'poster-square.png', 1080, 1080],
   ['banner.html', 'banner-1280x640.png', 1280, 640],
+  ['qr-card.html', 'qr-card.png', 720, 900],
 ];
 
 const browser = await chromium.launch({ executablePath: EDGE, headless: true });
