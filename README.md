@@ -64,7 +64,7 @@
 ## 🚀 本地运行
 
 ```bash
-git clone https://github.com/<your-name>/zhixing.git
+git clone https://github.com/windy193/zhixing.git
 cd zhixing
 npm install
 npm run dev        # 开发：http://localhost:5173
@@ -81,7 +81,7 @@ npm run preview    # 预览构建产物
 1. 在 GitHub 新建仓库 `zhixing`（public，不要勾选任何模板/README）；
 2. 推送代码（见下方“推送到 GitHub”）；
 3. 仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**；
-4. 等 Actions 跑完，访问 `https://<your-name>.github.io/zhixing/`。
+4. 等 Actions 跑完，访问 `https://windy193.github.io/zhixing/`。
 
 `vite.config.ts` 中 `base: './'`，所有资源均为相对路径，因此放在任意子路径、任意静态托管（Cloudflare Pages / Vercel / Netlify：Build command `npm run build`，Output `dist`）都能直接跑。
 
