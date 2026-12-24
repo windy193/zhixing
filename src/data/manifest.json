@@ -1,0 +1,91 @@
+{
+ "site": "知行",
+ "tagline": "期末刷题 · 考前速览",
+ "version": "v1.0.0",
+ "updated": "2026-12-24",
+ "contactEmail": "2772510971@qq.com",
+ "subjects": [
+  {
+   "id": "ai",
+   "name": "人工智能通识",
+   "short": "人智",
+   "color": "blue",
+   "mark": "AI",
+   "desc": "11 章 + Raptor 编程",
+   "banks": [
+    {
+     "id": "ai-full",
+     "name": "完整版",
+     "desc": "全章节逐题精刷",
+     "count": 625,
+     "file": "banks/ai-full.json",
+     "chapters": 12
+    },
+    {
+     "id": "ai-lite",
+     "name": "精简版",
+     "desc": "分层抽样核心题",
+     "count": 211,
+     "file": "banks/ai-lite.json",
+     "chapters": 12
+    }
+   ],
+   "recite": {
+    "enabled": true,
+    "basedOn": "ai-lite",
+    "title": "最简背诵版",
+    "desc": "只留题干与答案，考前 10 分钟过一遍"
+   },
+   "materials": [
+    {
+     "id": "ai-recite",
+     "name": "最简背诵版 PDF",
+     "desc": "211 题精简背诵 · 可打印",
+     "file": "files/ai-recite.pdf",
+     "filename": "人智最简背诵版.pdf",
+     "size": "287 KB"
+    }
+   ]
+  },
+  {
+   "id": "sz",
+   "name": "思想道德与法治",
+   "short": "思政",
+   "color": "amber",
+   "mark": "德法",
+   "desc": "6 章 · 单选 + 多选",
+   "banks": [
+    {
+     "id": "sz-full",
+     "name": "完整版",
+     "desc": "六章全覆盖",
+     "count": 465,
+     "file": "banks/sz-full.json",
+     "chapters": 6
+    }
+   ],
+   "recite": {
+    "enabled": false
+   },
+   "materials": [
+    {
+     "id": "sz-handbook",
+     "name": "开卷速查手册",
+     "desc": "随堂测 / 开卷查题 · 三步查题按点作答",
+     "file": "files/sz-handbook.pdf",
+     "filename": "政治大题开卷速查手册.pdf",
+     "size": "3.4 MB",
+     "badge": "开卷必备"
+    },
+    {
+     "id": "sz-essay",
+     "name": "政治大题复习资料",
+     "desc": "高频大题答题要点 · 25 页",
+     "file": "files/sz-essay.pdf",
+     "filename": "政治大题复习资料.pdf",
+     "size": "1.4 MB"
+    }
+   ]
+  }
+ ]
+}
