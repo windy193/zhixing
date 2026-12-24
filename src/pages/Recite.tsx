@@ -1,3 +1,4 @@
+import { downloadFile, withSharecode } from '../lib/asset'
 import { useEffect, useMemo, useState } from 'react'
 import type { Bank, Question } from '../types'
 import { findBank, manifest, reciteBankId } from '../lib/manifest'
@@ -94,7 +95,7 @@ export default function Recite() {
                 <Icon name="arrow-right" size={15} /> 去刷精简版 {bank.count} 题
               </button>
               {pdf && (
-                <a className="btn ghost sm" href={pdf.file} download={pdf.filename}>
+                <a className="btn ghost sm" href={withSharecode(pdf.file)} download={pdf.filename} onClick={(e) => { e.preventDefault(); void downloadFile(pdf.file, pdf.filename) }}>
                   <Icon name="download" size={15} /> 下载背诵版 PDF
                 </a>
               )}

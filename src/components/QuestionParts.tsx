@@ -1,3 +1,4 @@
+import { withSharecode } from '../lib/asset'
 import type { ReactNode } from 'react'
 import type { Question } from '../types'
 import { TYPE_LABEL } from '../lib/bank'
@@ -13,7 +14,7 @@ export function Stem({ q }: { q: Question }) {
       <div className="stem-text">{q.stem}</div>
       {q.image && (
         <div className="stem-fig">
-          <img src={q.image} alt="题目配图" loading="lazy" />
+          <img src={withSharecode(q.image)} alt="题目配图" loading="lazy" />
         </div>
       )}
     </div>

@@ -1,3 +1,4 @@
+import { withSharecode } from '../lib/asset'
 import { manifest } from '../lib/manifest'
 import { navigate } from '../lib/router'
 import { TopBar } from '../components/QuestionParts'
@@ -11,7 +12,7 @@ export default function About() {
       <TopBar onBack={() => navigate('/')} title="关于知行" />
 
       <section className="about-hero">
-        <img src="./logo.svg" alt="知行 logo" />
+        <img src={withSharecode('./logo.svg')} alt="知行 logo" />
         <h1>知行</h1>
         <div className="ver">ZHIXING · v1.0 · {year}.12</div>
         <p>一个面向大学生的期末复习刷题站：顺序刷题、模拟考试、错题本、考前速览，还有开卷资料随手可下。名字取自「知行合一」——知道了，更要练到、做到。</p>

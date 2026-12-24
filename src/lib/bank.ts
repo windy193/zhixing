@@ -1,3 +1,4 @@
+import { withSharecode } from './asset'
 import type { Bank, QType, Question } from '../types'
 
 export const TYPE_LABEL: Record<QType, string> = {
@@ -16,7 +17,7 @@ const cache = new Map<string, Promise<Bank>>()
 export function loadBank(file: string): Promise<Bank> {
   let p = cache.get(file)
   if (!p) {
-    p = fetch(file)
+    p = fetch(withSharecode(file))
       .then((r) => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`)
         return r.json() as Promise<Bank>

@@ -1,3 +1,4 @@
+import { downloadFile, withSharecode } from '../lib/asset'
 import { useState } from 'react'
 import type { BankState } from '../types'
 import { manifest } from '../lib/manifest'
@@ -177,10 +178,10 @@ export default function Home() {
               <div className="mat-title">{m.name}{m.badge && <span className="mat-badge">{m.badge}</span>}</div>
               <div className="mat-desc">{m.desc} · {m.size}</div>
               <div className="mat-actions">
-                <a className="btn soft sm" href={m.file} download={m.filename}>
+                <a className="btn soft sm" href={withSharecode(m.file)} download={m.filename} onClick={(e) => { e.preventDefault(); void downloadFile(m.file, m.filename) }}>
                   <Icon name="download" size={16} /> 下载 PDF
                 </a>
-                <a className="btn ghost sm" href={m.file} target="_blank" rel="noreferrer">
+                <a className="btn ghost sm" href={withSharecode(m.file)} target="_blank" rel="noreferrer">
                   <Icon name="eye" size={16} /> 在线预览
                 </a>
               </div>
